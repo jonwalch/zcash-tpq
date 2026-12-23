@@ -48,14 +48,14 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: actions-rust-lang/setup-rust-toolchain@ecabd13d1c56bd1345c230e542e9144811ad706f #v2.0.0
+      - uses: actions-rust-lang/setup-rust-toolchain@3f76200202540b8520e0c156f4476e06c333d410 #v2.0.2
         with:
           toolchain: stable
           cache-key: zcashd-compat-regtest
           cache-on-failure: true
           cache-save-if: ${{ github.ref == 'refs/heads/main' }}
 
-      - uses: taiki-e/install-action@1e29709c0ec63babbe8f266397a465f29a825f91 #v2.87.31
+      - uses: taiki-e/install-action@796b71f44efba433c90f3fb578eeb2fc2e0c364c #v2.91.2
         with:
           tool: cargo-nextest
 
